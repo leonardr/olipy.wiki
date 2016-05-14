@@ -1,1 +1,1 @@
-[Foo](bar)
+[testing documentation](testing)
